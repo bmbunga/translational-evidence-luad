@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/
+data/interim/
+data/processed/
+
+# Outputs
+outputs/tables/
+outputs/reports/
+outputs/figures/*.png
+outputs/figures/*.jpg
+outputs/figures/*.pdf
+
+# Keep selected showcase figures if needed
+!outputs/figures/selected_figures_only/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Logs
+*.log
